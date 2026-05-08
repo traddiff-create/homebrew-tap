@@ -1,10 +1,10 @@
 class Clawd < Formula
   desc "StoneD CLI — scaffold and manage file-defined personal AI workspaces"
   homepage "https://github.com/traddiff-create/stoned-os"
-  url "https://github.com/traddiff-create/stoned-os/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "b90dacd9980c39db4c8cbe57179599483029043166c46d6ea32286cc4dc02c36"
+  url "https://github.com/traddiff-create/stoned-os/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "6ee0fe0619cf263295cd23998d385cb4e2c92601375e32a09d6eee76ecbe34d4"
   license "MIT"
-  version "0.3.0"
+  version "0.4.0"
 
   depends_on "node@22"
 
